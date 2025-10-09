@@ -17,7 +17,7 @@ function Home() {
   const [checked, setChecked] = useState([]);
 
   function getallprods() {
-    fetch(`https://ecommback-wmlf.onrender.com/product/all-products`).then(
+    fetch("https://ecommback-wmlf.onrender.com/product/all-products").then(
       (res1) => {
         res1.json().then((res2) => {
           console.log(res2);
@@ -145,3 +145,4 @@ function Home() {
 }
 
 export default Home;
+
